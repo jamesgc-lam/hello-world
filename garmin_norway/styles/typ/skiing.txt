@@ -1,0 +1,39 @@
+; mkgmap TYP source — skiing (blue groomed tracks prominent)
+[_id]
+FID=7002
+ProductCode=1
+CodePage=1252
+[end]
+
+[_line]
+Type=0x1c
+String1=0x04,Ski route
+LineWidth=4
+BorderWidth=1
+Xpm="0 0 1 0"
+"1 c #0057b7"
+[end]
+
+[_line]
+Type=0x1d
+String1=0x04,Downhill piste
+LineWidth=4
+Xpm="0 0 1 0"
+"1 c #ef3b2c"
+[end]
+
+[_line]
+Type=0x16
+String1=0x04,Hiking (faint)
+LineWidth=2
+Xpm="0 0 1 0"
+"1 c #888888"
+[end]
+
+[_line]
+Type=0x21
+String1=0x04,Contour major
+LineWidth=2
+Xpm="0 0 1 0"
+"1 c #8a5a2a"
+[end]

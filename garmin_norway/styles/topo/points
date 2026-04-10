@@ -1,0 +1,6 @@
+# mkgmap points style — neutral topo
+# See https://www.mkgmap.org.uk/doc/style-manual for syntax.
+
+natural=peak [0x6616 resolution 20]
+tourism=alpine_hut | tourism=wilderness_hut [0x2f09 resolution 21]
+amenity=shelter [0x2f0a resolution 22]

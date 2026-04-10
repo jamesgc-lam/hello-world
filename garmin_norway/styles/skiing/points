@@ -1,0 +1,3 @@
+tourism=alpine_hut | tourism=wilderness_hut [0x2f09 resolution 19]
+amenity=shelter     [0x2f0a resolution 21]
+natural=peak        [0x6616 resolution 21]

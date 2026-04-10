@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "garmin-norway-map"
+version = "0.1.0"
+description = "Build custom Garmin fenix maps from Kartverket + OpenStreetMap data for Norway"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "hello-world" }]
+dependencies = [
+    "requests>=2.31",
+    "shapely>=2.0",
+    "pyproj>=3.6",
+    "owslib>=0.29",
+    "folium>=0.15",
+    "flask>=3.0",
+    "tqdm>=4.66",
+    "lxml>=4.9",
+]
+
+[project.optional-dependencies]
+contours = ["phyghtmap>=2.23"]
+test = ["pytest>=7.4", "pytest-mock>=3.12"]
+
+[project.scripts]
+garmin-norway-map = "garmin_norway.cli:main"
+
+[tool.setuptools]
+packages = [
+    "garmin_norway",
+    "garmin_norway.sources",
+    "garmin_norway.web",
+]
+
+[tool.setuptools.package-data]
+"garmin_norway" = [
+    "styles/topo/*",
+    "styles/hiking/*",
+    "styles/skiing/*",
+    "styles/typ/*.txt",
+    "web/templates/*.html",
+    "web/static/*",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

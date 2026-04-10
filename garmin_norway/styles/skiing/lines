@@ -1,0 +1,27 @@
+# Skiing style — ski routes and pistes dominate
+
+# Groomed nordic tracks (piste:type=nordic)
+piste:type=nordic & piste:grooming=classic [0x1c resolution 19]
+piste:type=nordic                          [0x1c resolution 20]
+piste:type=downhill                        [0x1d resolution 20]
+piste:type=skitour                         [0x1b resolution 21]
+
+# Ski routes from relations / kartverket
+route=ski & source=kartverket   [0x1c resolution 19]
+route=ski                        [0x1c resolution 20]
+
+# Summer hiking trails rendered faint so they still provide context
+route=hiking                     [0x16 resolution 22]
+highway=path                     [0x16 resolution 23]
+
+# Roads
+highway=primary                  [0x02 road_class=3 road_speed=4 resolution 19]
+highway=secondary                [0x03 road_class=2 road_speed=3 resolution 20]
+
+# Water
+waterway=river                   [0x1f resolution 20]
+
+# Contours — every 20m emphasised because avalanche terrain reading matters
+contour=elevation & contour_ext=elevation_major  [0x21 resolution 18]
+contour=elevation & contour_ext=elevation_medium [0x22 resolution 20]
+contour=elevation & contour_ext=elevation_minor  [0x23 resolution 22]

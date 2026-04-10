@@ -1,0 +1,33 @@
+; mkgmap TYP source — neutral topo (hex ids match styles/topo/lines)
+[_id]
+FID=7000
+ProductCode=1
+CodePage=1252
+[end]
+
+[_line]
+Type=0x16
+String1=0x04,Path
+LineWidth=3
+BorderWidth=0
+UseOrientation=N
+Xpm="0 0 1 0"
+"1 c #555555"
+[end]
+
+[_line]
+Type=0x1c
+String1=0x04,Ski route
+LineWidth=3
+BorderWidth=0
+Xpm="0 0 1 0"
+"1 c #0057b7"
+[end]
+
+[_line]
+Type=0x21
+String1=0x04,Contour major
+LineWidth=2
+Xpm="0 0 1 0"
+"1 c #8a5a2a"
+[end]

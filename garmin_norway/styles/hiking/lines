@@ -1,0 +1,24 @@
+# Hiking style — trails are the stars of the show
+
+# Trails first (highest priority)
+route=hiking & source=kartverket [0x16 road_class=0 road_speed=1 resolution 20]
+route=hiking                     [0x16 road_class=0 road_speed=1 resolution 21]
+highway=path & source=kartverket [0x16 road_class=0 road_speed=1 resolution 21]
+highway=path                     [0x16 road_class=0 road_speed=1 resolution 22]
+highway=footway                  [0x16 resolution 22]
+highway=track                    [0x0a road_class=0 road_speed=1 resolution 22]
+highway=bridleway                [0x16 resolution 22]
+
+# Roads (de-emphasised)
+highway=primary                  [0x02 road_class=3 road_speed=4 resolution 19]
+highway=secondary                [0x03 road_class=2 road_speed=3 resolution 20]
+highway=unclassified             [0x06 road_class=1 road_speed=2 resolution 21]
+
+# Water
+waterway=river                   [0x1f resolution 20]
+waterway=stream                  [0x18 resolution 22]
+
+# Contours
+contour=elevation & contour_ext=elevation_major  [0x21 resolution 19]
+contour=elevation & contour_ext=elevation_medium [0x22 resolution 21]
+contour=elevation & contour_ext=elevation_minor  [0x23 resolution 22]

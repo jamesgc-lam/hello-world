@@ -1,0 +1,2 @@
+type=route & route=ski    { apply { set route=ski } }
+type=route & route=hiking { apply { set route=hiking } }

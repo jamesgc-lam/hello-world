@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>garmin-norway-map</title>
+  <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        crossorigin="">
+  <link rel="stylesheet"
+        href="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.css">
+  <link rel="stylesheet"
+        href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+  <header>
+    <h1>garmin-norway-map</h1>
+    <p>Draw a rectangle or polygon, pick a basemap style, and build a
+       custom Garmin <code>.img</code> for your fenix.</p>
+  </header>
+
+  <main>
+    <section id="map-pane">
+      <div id="map"></div>
+    </section>
+
+    <aside id="controls">
+      <form id="build-form">
+        <label>Basemap style
+          <select name="basemap">
+            {% for b in basemap_choices %}
+            <option value="{{ b }}">{{ b }}</option>
+            {% endfor %}
+          </select>
+        </label>
+
+        <fieldset>
+          <legend>Trail sources</legend>
+          {% for t in trail_sources %}
+          <label><input type="checkbox" name="trails" value="{{ t }}" checked> {{ t }}</label>
+          {% endfor %}
+        </fieldset>
+
+        <label>Contour interval (m)
+          <input type="number" name="contours" value="20" min="0" step="5">
+        </label>
+
+        <label>Map name
+          <input type="text" name="map_name" value="Norway custom">
+        </label>
+
+        <div class="actions">
+          <button type="button" id="btn-preview">Preview</button>
+          <button type="button" id="btn-build">Build .img</button>
+        </div>
+      </form>
+
+      <section id="progress">
+        <h3>Progress</h3>
+        <ul id="log"></ul>
+      </section>
+
+      <section id="artefacts" hidden>
+        <h3>Artefacts</h3>
+        <p><a id="preview-link" target="_blank">Open preview</a></p>
+        <p><a id="download-link">Download .img</a></p>
+      </section>
+    </aside>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.js"></script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

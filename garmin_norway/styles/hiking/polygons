@@ -1,0 +1,4 @@
+natural=water    [0x3c resolution 18]
+natural=wood     [0x50 resolution 20]
+landuse=forest   [0x50 resolution 20]
+building=yes     [0x13 resolution 23]

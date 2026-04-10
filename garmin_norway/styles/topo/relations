@@ -1,0 +1,4 @@
+# mkgmap relations style — propagate route tags to member ways
+
+type=route & route=hiking { apply { set route=hiking; set source='${source|!kartverket}' } }
+type=route & route=ski    { apply { set route=ski } }
